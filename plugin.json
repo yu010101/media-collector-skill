@@ -1,0 +1,22 @@
+{
+  "name": "media-collector",
+  "version": "1.0.0",
+  "description": "Multi-source media asset collector for YouTube video production. Search, download, and organize images, videos, and audio from Pexels, Pixabay, Unsplash, YouTube, and more. Integrates with existing skills for trend research, thumbnail generation, and SEO optimization.",
+  "author": {
+    "name": "yu01"
+  },
+  "license": "MIT",
+  "skills": ".",
+  "keywords": [
+    "youtube",
+    "media",
+    "assets",
+    "stock-photos",
+    "video-production",
+    "thumbnail",
+    "b-roll",
+    "pexels",
+    "pixabay",
+    "unsplash"
+  ]
+}
